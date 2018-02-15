@@ -1,6 +1,6 @@
 # UX Requirements Analysis
 
-## Power User Interviews 
+## "Power-User" Interviews 
 
 1. Reasons for participating in the interview
 * need for improvements (2x)
